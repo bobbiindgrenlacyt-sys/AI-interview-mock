@@ -1,0 +1,8 @@
+
+{
+  "name": "SmartJob AI Career Copilot",
+  "description": "An end-to-end AI-powered career platform featuring automated resume tailoring, visual application tracking, and real-time interview coaching.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
